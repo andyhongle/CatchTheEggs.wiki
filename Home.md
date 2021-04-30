@@ -1,6 +1,6 @@
-Welcome to the ___Catcher wiki!
+Welcome to the CatchTheEggs! wiki!
 
-# ___Catcher Design Documents
+# CatchTheEggs! Design Documents
 
 * [Background](https://github.com/andyhongle/andyhongle.github.io/wiki/Background)
 * [Functionality and MVP](https://github.com/andyhongle/andyhongle.github.io/wiki/Functionality-&-MVP)
